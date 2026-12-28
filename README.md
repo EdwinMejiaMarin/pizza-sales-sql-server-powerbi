@@ -4,6 +4,8 @@
 ![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?logo=powerbi&logoColor=black)
 ![Excel](https://img.shields.io/badge/Excel-CSV%20source-217346?logo=microsoftexcel&logoColor=white)
 
+**Live demo:** [Open the interactive Pizza Sales dashboard](https://edwinmejiamarin.github.io/pizza-sales-sql-server-powerbi/) — demand by month/day/hour, category and size mix, top pizzas (static GitHub Pages demo, no install required).
+
 ![Pizza sales dashboard](image.png)
 
 A 2015 sales analysis of a pizza chain using **SQL Server** for exploration and **Power BI** for an executive dashboard. The project answers practical questions: how much did we sell, what do customers order, and when is the store busiest?
