@@ -1,6 +1,6 @@
 # Pizza Sales Analysis with SQL Server & Power BI
 
-**English** | [Espa?ol](README.es.md)
+**English** | [Español](README.es.md)
 
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?logo=microsoftsqlserver&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?logo=powerbi&logoColor=black)
